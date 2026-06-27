@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jogos e Treinos</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-image: url("imagem04.png");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: white;
+}
+
+/* camada escura para melhorar leitura */
+.overlay {
+    background: rgba(0, 0, 0, 0.6);
+    min-height: 100vh;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    margin: 0;
+    font-size: 36px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* caixas */
+.box {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 12px;
+    backdrop-filter: blur(5px);
+}
+
+.box h2 {
+    margin-top: 0;
+    color: #00ff9d;
+}
+
+/* botão */
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    background: #00ff9d;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #00cc7a;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="overlay">
+
+<header>
+    <h1>⚽ Jogos e Treinos</h1>
+    <p>Organização dos treinos e partidas da escolinha</p>
+</header>
+
+<div class="container">
+
+    <div class="box">
+        <h2>📅 Próximos Treinos</h2>
+        <p>Segunda-feira - Sub-10 - 16h00</p>
+        <p>Quarta-feira - Sub-13 - 17h30</p>
+        <p>Sexta-feira - Sub-15 - 18h00</p>
+    </div>
+
+    <div class="box">
+        <h2>⚽ Próximos Jogos</h2>
+        <p>Sábado - Escolinha vs Bairro FC - 09h00</p>
+        <p>Domingo - Amistoso Sub-13 - 10h30</p>
+    </div>
+
+    <div class="box">
+        <h2>📝 Criar novo evento</h2>
+        <p>Adicionar treino ou jogo (apenas professores)</p>
+        <button>Criar evento</button>
+    </div>
+
+</div>
+
+</div>
+
+</body>
+</html>

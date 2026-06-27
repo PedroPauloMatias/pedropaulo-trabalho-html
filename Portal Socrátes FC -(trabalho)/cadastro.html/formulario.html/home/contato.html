@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Comentários</title>
+
+<style>
+  body {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+  }
+
+  h2 {
+    color: white;
+    text-shadow: 2px 2px 4px black;
+  }
+
+  input {
+    padding: 8px;
+    margin: 5px;
+    width: 250px;
+  }
+
+  textarea {
+    width: 400px;
+    height: 120px;
+    padding: 10px;
+    resize: none;
+    margin: 5px;
+  }
+
+  button {
+    padding: 8px 15px;
+    cursor: pointer;
+  }
+
+  table {
+    margin: 20px auto;
+    width: 60%;
+    border-collapse: collapse;
+    background-color: rgb(72, 255, 0);
+  }
+
+  th, td {
+    border: 1px solid #ffffff;
+    padding: 10px;
+  }
+
+  th {
+    background-color: #4abe06;
+  }
+</style>
+</head>
+
+<body style="
+background-image: url('imagem03.png');
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+background-attachment: fixed;
+">
+
+<h2>Escreva suas dúvidas, sugestões ou reclamações</h2>
+
+<input type="text" id="nome" placeholder="Seu nome">
+
+<br>
+
+<textarea id="comentario" placeholder="Digite seu comentário aqui..."></textarea>
+
+<br>
+
+<button onclick="salvarComentario()">Enviar</button>
+
+<!-- Tabela de comentários -->
+<table id="tabelaComentarios">
+  <tr>
+    <th>Nome</th>
+    <th>Comentário</th>
+  </tr>
+</table>
+
+<script>
+function salvarComentario() {
+  const nome = document.getElementById("nome").value.trim();
+  const comentario = document.getElementById("comentario").value.trim();
+
+  if (nome === "" || comentario === "") {
+    alert("Preencha o nome e o comentário.");
+    return;
+  }
+
+  const tabela = document.getElementById("tabelaComentarios");
+  const linha = tabela.insertRow();
+
+  linha.insertCell(0).textContent = nome;
+  linha.insertCell(1).textContent = comentario;
+
+  document.getElementById("nome").value = "";
+  document.getElementById("comentario").value = "";
+}
+</script>
+
+<h2>Telefone: (61)9912-4355</h2>
+<h2>Localização: ST QNP 28-Ceilândia, Brasília-DF</h2>

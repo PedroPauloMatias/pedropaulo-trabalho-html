@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+
+<html lang="pt-br">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Loja de Coletes</title>
+
+
+
+    <style>
+
+    body {
+
+      font-family: Arial, sans-serif;
+
+      background-color: #059c05;
+
+      background-image: url('imagem05.png');
+
+      background-size: cover;
+
+      background-position: center;
+
+      background-repeat: no-repeat;
+
+      background-attachment: fixed;
+
+
+
+      display: flex;
+
+      justify-content: center;
+
+      align-items: center;
+
+      height: 100vh;
+
+      margin: 0;
+
+    }
+
+
+
+        .container {
+
+            display: flex;
+
+            justify-content: center;
+
+            gap: 20px;
+
+            flex-wrap: wrap;
+
+            margin-top: 30px;
+
+        }
+
+
+
+        .produto {
+
+            background: rgb(72, 255, 0);
+
+            width: 200px;
+
+            border-radius: 10px;
+
+            box-shadow: 0 0 10px rgba(7, 7, 7, 0.1);
+
+            padding: 10px;
+
+        }
+
+
+
+        .produto img {
+
+            width: 100%;
+
+            height: 180px;
+
+            object-fit: cover;
+
+            border-radius: 8px;
+
+        }
+
+
+
+        .preco {
+
+            margin: 10px 0;
+
+            font-size: 18px;
+
+            font-weight: bold;
+
+        }
+
+
+
+        button {
+
+            background: green;
+
+            color: white;
+
+            border: none;
+
+            padding: 10px;
+
+            width: 100%;
+
+            border-radius: 5px;
+
+            cursor: pointer;
+
+        }
+
+
+
+        button:hover {
+
+            background: darkgreen;
+
+        }
+
+    </style>
+
+</head>
+
+
+
+<body>
+
+
+
+<div class="container">
+
+
+
+    <div class="produto">
+
+        <div class="nome">Colete</div>
+
+
+
+        <select class="cor">
+
+            <option>Vermelho</option>
+
+            <option>Roxo</option>
+
+            <option>Amarelo</option>
+
+            <option>Verde</option>
+
+        </select>
+
+
+
+        <select class="tamanho">
+
+            <option>PP</option>
+
+            <option>P</option>
+
+            <option>M</option>
+
+            <option>G</option>
+
+            <option>GG</option>
+
+        </select>
+
+
+
+        <div class="preco">R$ 25,00</div>
+
+        <button>Comprar</button>
+
+    </div>
+
+
+
+    <div class="produto">
+
+        <div class="nome">Caneleiras</div>
+
+
+
+        <select class="Tamanho">
+
+            <option>PP</option>
+
+            <option>P</option>
+
+            <option>M</option>
+
+            <option>G</option>
+
+            <option>GG</option>
+
+        </select>
+
+
+
+        <div class="preco">R$ 20,00</div>
+
+        <button>Comprar</button>
+
+    </div>
+
+
+
+</div>
+
+
+
+<div class="container">
+
+
+
+    <div class="produto">
+
+        <div class="nome">Chuteiras</div>
+
+
+
+        <select class="cor">
+
+            <option>Preta</option>
+
+            <option>Branca</option>
+
+            <option>Azul</option>
+
+            <option>Laranja</option>
+
+        </select>
+
+
+
+        <select class="tamanho">
+
+            <option>38</option>
+
+            <option>39</option>
+
+            <option>40</option>
+
+            <option>41</option>
+
+        </select>
+
+
+
+        <div class="preco">R$ 130,00</div>
+
+        <button>Comprar</button>
+
+    </div>
+
+
+
+    <div class="produto">
+
+        <div class="nome">Bola</div>
+
+
+
+        <select class="tamanho">
+
+            <option>tamanho 2</option>
+
+            <option>tamanho 3 </option>
+
+            <option>tamanho 4</option>
+
+            <option>tamanho 5</option>
+
+        </select> 
+
+
+
+        <div class="preco">R$ 30,00</div>
+
+        <button>Comprar</button>
+
+    </div>
+
+
+
+</div>
+
+
+
+<div class="container">
+
+
+
+    <div class="produto">
+
+        <div class="nome">meiões</div>
+
+
+
+        <select class="cor">
+
+            <option>Preta</option>
+
+            <option>Branca</option>
+
+            <option>Azul</option>
+
+            <option>Laranja</option>
+
+        </select>
+
+
+
+        <select class="tamanho">
+
+            <Option>PP</Option>
+
+            <option>P</option>
+
+            <option>M</option>
+
+            <option>G</option>
+
+            <option>GG</option>
+
+        </select>
+
+
+
+        <div class="preco">R$ 15,00</div>
+
+        <button>Comprar</button>
+
+    </div>
+
+
+
+    <div class="produto">
+
+        <div class="nome">luvas de goleiro</div>
+
+
+
+        <select class="Tamanho">
+
+            <option>15 cm</option>
+
+            <option>16 cm</option>
+
+            <option>17 cm</option>
+
+            <option>18 cm</option>
+
+        </select>
+
+
+
+        <div class="preco">R$ 60,00</div>
+
+        <button>Comprar</button>
+
+    </div>
+
+
+
+</div>
+
+
+
+<!-- 🔽 SÓ ISSO FOI ADICIONADO -->
+
+<script>
+
+    const botoes = document.querySelectorAll("button");
+
+
+
+    botoes.forEach(botao => {
+
+        botao.addEventListener("click", function () {
+
+            window.location.href = "QR code.html";
+
+        });
+
+    });
+
+</script>
+
+
+
+</body>
+
+</html>

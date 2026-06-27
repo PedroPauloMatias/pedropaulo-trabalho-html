@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portal Sócrates FC</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-image: url('imagem.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    flex-direction: column;
+}
+
+h1 {
+    color: white;
+    text-align: center;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+}
+
+form {
+    width: 500px;
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+
+fieldset {
+    margin-bottom: 20px;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+input,
+select,
+textarea {
+    margin-top: 5px;
+    padding: 8px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+textarea {
+    height: 120px;
+}
+
+.botoes {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    color: white;
+}
+
+button[type="submit"] {
+    background-color: green;
+}
+
+button[type="reset"] {
+    background-color: red;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+</style>
+
+</head>
+<body>
+
+<h1>Portal Sócrates FC</h1>
+
+<form id="formBYD">
+
+    <fieldset>
+        <legend>Cadastro de Estudante</legend>
+
+        <label for="nome">Nome do estudante:</label>
+        <input type="text" id="nome" name="nome" maxlength="35" required>
+
+        <label for="idade">Idade do estudante:</label>
+        <input type="number" id="idade" name="idade" min="4" max="17" required>
+
+        <label for="genero">Gênero:</label>
+<select id="genero" name="genero" required>
+    <option value="masculino">Masculino</option>
+    <option value="feminino">Feminino</option>
+</select>
+
+        <label for="horario">Horário:</label>
+<select id="genero" name="horario" required>
+    <option value="matutino">Matutino</option>
+    <option value="vespertino">Vespertino</option>
+    <option value="noturno">Nortuno</option>
+</select>
+
+        <label for="nome">Nome do respósavel:</label>
+        <input type="text" id="nome" name="nome" maxlength="35" required> 
+
+        <label for="telefone">Telefone/Celular:</label>
+        <input type="tell" id="telefone" name="telefone" maxlength="14" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" maxlength="35" required>
+
+        <label for="nome">Criar uma senha:</label>
+        <input type="password" id="senha" name="password" maxlength="8" required>
+        
+
+        <label for="estado">Estado:</label>
+        <select id="estado" name="estado" required>
+            <option value="">Selecione um estado</option>
+            <option value="AC">AC</option>
+            <option value="AL">AL</option>
+            <option value="AP">AP</option>
+            <option value="AM">AM</option>
+            <option value="BA">BA</option>
+            <option value="CE">CE</option>
+            <option value="DF">DF</option>
+            <option value="ES">ES</option>
+            <option value="GO">GO</option>
+            <option value="MA">MA</option>
+            <option value="MT">MT</option>
+            <option value="MS">MS</option>
+            <option value="MG">MG</option>
+            <option value="PA">PA</option>
+            <option value="PB">PB</option>
+            <option value="PR">PR</option>
+            <option value="PE">PE</option>
+            <option value="PI">PI</option>
+            <option value="RJ">RJ</option>
+            <option value="RN">RN</option>
+            <option value="RS">RS</option>
+            <option value="RO">RO</option>
+            <option value="RR">RR</option>
+            <option value="SC">SC</option>
+            <option value="SP">SP</option>
+            <option value="SE">SE</option>
+            <option value="TO">TO</option>
+      </select>
+
+    </fieldset>
+
+    <div class="botoes">
+        <button type="submit">Enviar</button>
+        <button type="reset">Limpar</button>
+    </div>
+
+</form>
+
+<script>
+document.getElementById("formBYD").addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    window.location.href = "home/pagina01.html";
+});
+</script>
